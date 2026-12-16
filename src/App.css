@@ -438,3 +438,6 @@ html{background:var(--bg)}
 .slink .sslash{position:relative;top:-.094em}
 .cf-in input:not(:disabled),.cf-in textarea:not(:disabled){border-color:var(--accent)}
 .hero-out{color:transparent;-webkit-text-stroke:clamp(1.5px,.018em,3px) var(--text);letter-spacing:-.005em}
+/* Hero typewriter: hidden part keeps layout; no slide-in so lines never move */
+.hero-ghost{visibility:hidden}
+.hero-title>span{transform:none;transition:opacity .2s var(--ease)}

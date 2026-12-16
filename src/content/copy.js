@@ -6,7 +6,7 @@ export const COPY = {
       greeting: 'Hello.',
       beforeName: "I'm ",
       afterName: '',
-      roles: ['Shopify Select Partner', 'Frontend Developer', 'Vibe Coder'],
+      roles: ['Shopify Select Partner', 'Frontend Developer'],
       scroll: 'Scroll'
     },
     work: {
@@ -45,7 +45,7 @@ export const COPY = {
       greeting: 'Szia.',
       beforeName: '',
       afterName: ' vagyok',
-      roles: ['Shopify Select Partner', 'Frontend fejlesztő', 'Vibe Coder'],
+      roles: ['Shopify Select Partner', 'Frontend fejlesztő'],
       scroll: 'Görgess'
     },
     work: {
