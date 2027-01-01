@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { prefersReducedMotion, goToSection } from '../lib/motion.js'
+import SilverBadge from './SilverBadge.jsx'
 
 // Full text is always rendered so both lines keep their final size and position;
 // the not-yet-typed part is only hidden, so nothing jumps while typing.
@@ -146,6 +147,7 @@ function Hero({ strings, scrollLabel, ariaLabel }) {
             <span className="txt">{typed}</span>
             <span className="caret" aria-hidden="true" />
           </div>
+          <SilverBadge active={rotOn} />
         </div>
       </div>
       <button

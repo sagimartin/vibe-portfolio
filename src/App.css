@@ -433,3 +433,29 @@ html{background:var(--bg)}
 /* Hero typewriter: hidden part keeps layout; no slide-in so lines never move */
 .hero-ghost{visibility:hidden}
 .hero-title>span{transform:none;transition:opacity .2s var(--ease)}
+/* Shopify badge in the hero. Out of flow, so the title never moves. The video has black outside the plate's
+   rounded corners; the radius is the plate's own, so only that black is clipped.
+   The Hungarian title is wider, so its badge is smaller to stay clear of the asterisk. */
+.hero-block{position:relative}
+.hero-badge{position:absolute;left:0;top:calc(100% + 28px);width:112px;aspect-ratio:1;border-radius:9.8%;overflow:hidden;visibility:hidden;opacity:0;transition:opacity .5s var(--ease),transform .25s var(--ease)}
+.hero-badge.on{visibility:visible;opacity:1}
+.hero-badge img,.hero-badge video{display:block;width:100%;height:100%}
+.hero-badge:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+@media (min-width:1100px){
+.hero-badge{left:auto;right:0;top:auto;bottom:0;width:clamp(150px,14vw,190px)}
+html[lang=hu] .hero-badge{width:clamp(108px,10vw,136px)}
+}
+@media (max-width:1099px) and (max-height:640px){
+.hero-badge{top:calc(100% + 18px);width:84px}
+}
+@media (min-width:640px) and (max-width:1099px) and (max-height:560px){
+.hero-badge{left:auto;right:0;top:auto;bottom:0;width:96px}
+html[lang=hu] .hero-badge{width:64px}
+}
+@media (hover:hover){
+.hero-badge:hover{transform:translateY(-3px)}
+}
+@media (prefers-reduced-motion:reduce){
+.hero-badge{transition:none}
+.hero-badge:hover{transform:none}
+}
