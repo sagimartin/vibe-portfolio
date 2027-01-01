@@ -33,7 +33,7 @@ export const PROJECT_TRANSLATIONS = {
     'campanima-com': {
       summary: 'Mozgás- és mindfulness-elvonulások',
       description:
-        'A Camp Anima kiscsoportos mozgás- és mindfulness-elvonulásokat szervez. Az előző Toszkánában volt, a 2027-esek Zalában és egy Comói-tó feletti középkori kastélyban lesznek.\n\nA programban pilates, qi gong és közös vacsorák szerepelnek.\n\nAz oldal Shopifyon fut, de nem klasszikus webshop, hanem lifestyle oldal foglalással.'
+        'A Camp Anima kiscsoportos mozgás- és mindfulness-elvonulásokat szervez. Az előző Toszkánában volt, a 2027-esek Zalában és egy Comói-tó feletti középkori kastélyban lesznek.\n\nAz oldal Shopifyon fut, de nem klasszikus webshop, hanem lifestyle oldal foglalással.\n\nA legfrissebb programokért nézd meg az oldalt.'
     },
     'vitezkurtos-hu': {
       summary: 'ERDÉLYI KÜRTŐSKALÁCS MANUFAKTÚRA',
