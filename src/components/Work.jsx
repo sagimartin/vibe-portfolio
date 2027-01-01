@@ -4,6 +4,20 @@ import { prefersReducedMotion, slideToNode } from '../lib/motion.js'
 
 const isVector = (src) => /\.svg(\?|$)/.test(src || '') || /^data:image\/svg/.test(src || '')
 
+// turns the first mention of a related project into a link that opens it
+function RelatedText({ text, related, onOpen }) {
+  const at = text.indexOf(related.label)
+  return (
+    <>
+      {text.slice(0, at)}
+      <button type="button" className="plink" onClick={() => onOpen(related.id)}>
+        {related.label}
+      </button>
+      {text.slice(at + related.label.length)}
+    </>
+  )
+}
+
 function Work({ strings, projects, ariaLabel }) {
   const [openId, setOpenId] = useState(null)
   const itemRefs = useRef([])
@@ -20,6 +34,11 @@ function Work({ strings, projects, ariaLabel }) {
     },
     [openId]
   )
+
+  function openRelated(id) {
+    toggle(id, projects.findIndex((project) => project.id === id))
+    document.getElementById('row-' + id)?.focus({ preventScroll: true })
+  }
 
   const reduce = prefersReducedMotion()
 
@@ -45,6 +64,9 @@ function Work({ strings, projects, ariaLabel }) {
           const paragraphs = String(project.description || '')
             .split('\n\n')
             .filter(Boolean)
+          const relatedAt = project.related
+            ? paragraphs.findIndex((text) => text.includes(project.related.label))
+            : -1
 
           return (
             <div
@@ -120,7 +142,13 @@ function Work({ strings, projects, ariaLabel }) {
                     <div className="dbody">
                       <p className="lead">{project.summary}</p>
                       {paragraphs.map((text, i) => (
-                        <p key={i}>{text}</p>
+                        <p key={i}>
+                          {i === relatedAt ? (
+                            <RelatedText text={text} related={project.related} onOpen={openRelated} />
+                          ) : (
+                            text
+                          )}
+                        </p>
                       ))}
                       <a
                         className="cta fill"

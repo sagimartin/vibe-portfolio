@@ -13,6 +13,7 @@ export function getLocalizedProjects(language) {
         ...project,
         logoRatio: fit.ratio,
         logoScale: fit.scale,
+        logoStripScale: fit.strip || fit.scale,
         summary: translation.summary || project.summary,
         description: translation.description || project.description,
         imageLight: imageSet.light,

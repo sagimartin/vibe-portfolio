@@ -33,7 +33,7 @@ function Brands({ strings, projects, language }) {
           name: project.title,
           logo: project.imageLight,
           ratio: project.logoRatio,
-          scale: project.logoScale,
+          scale: project.logoStripScale,
           own: true
         })),
         ...PARTNERS

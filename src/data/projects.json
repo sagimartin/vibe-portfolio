@@ -128,9 +128,27 @@
       "badge": "Shopify",
       "imageKey": "celeni",
       "url": "https://celeni.hu",
-      "relatedLink": {
+      "related": {
         "label": "Camp Anima",
-        "url": "https://celeni.hu/pages/campanima"
+        "id": "campanima-com"
+      }
+    },
+    {
+      "id": "campanima-com",
+      "title": "CampAnima.com",
+      "summary": "Movement & mindfulness retreats",
+      "description": "Camp Anima organizes small movement and mindfulness retreats off the grid, from a medieval castle in the Italian Alps to the Zala Hills in Hungary.\n\nIt is a sister brand of Celeni. The site has its own domain and design, but both are run from one Shopify admin.\n\nThe English and Hungarian pages present each retreat with its program and prices. There is no online checkout, guests reserve their place by email.",
+      "tags": [
+        "Shopify",
+        "Atelier theme",
+        "Multi-language"
+      ],
+      "badge": "Shopify",
+      "imageKey": "campanima",
+      "url": "https://www.campanima.com/",
+      "related": {
+        "label": "Celeni",
+        "id": "celeni-hu"
       }
     },
     {

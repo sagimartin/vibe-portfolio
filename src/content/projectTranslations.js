@@ -30,6 +30,11 @@ export const PROJECT_TRANSLATIONS = {
       description:
         "A Celeni egy budapesti divatmárka, amely a precíz szabászatra és az időtlen, könnyed eleganciájú sziluettekre épül.\n\nMára a ruházaton és kiegészítőkön túl teljes életmód-márkává nőtte ki magát: a Celeni Design belsőépítészeti stílustervezést, brand- és social media szolgáltatásokat kínál, a Camp Anima pedig egy szezonális wellness retreat — pilates, regeneráló jóga és közös étkezések a természetben."
     },
+    'campanima-com': {
+      summary: 'Mozgás- és mindfulness-elvonulások',
+      description:
+        'A Camp Anima kis létszámú mozgás- és mindfulness-elvonulásokat szervez a hétköznapoktól távol, egy olasz alpesi középkori kastélytól a zalai dombokig.\n\nA Celeni testvérmárkája. Az oldalnak saját domainje és megjelenése van, de a kettő egy közös Shopify adminból fut.\n\nAz angol és magyar oldal programmal és árakkal mutatja be az elvonulásokat. Online fizetés nincs rajta, a vendégek e-mailben foglalnak helyet.'
+    },
     'vitezkurtos-hu': {
       summary: 'ERDÉLYI KÜRTŐSKALÁCS MANUFAKTÚRA',
       description:
