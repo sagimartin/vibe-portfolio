@@ -243,8 +243,16 @@ html{scroll-behavior:auto}
 footer#foot{border-top:0;padding:0;color:var(--muted);font-size:14px;position:relative;background:var(--bg)}
 .ft-in{width:min(1200px,85vw);margin-inline:auto}
 .ft-bar{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;justify-content:space-between;padding-block:22px;border-top:1px solid var(--border)}
-.ft-badge{display:block;order:1}
-.ft-badge img{display:block;height:72px;width:auto}
+.ft-badge{display:block;order:1;border-radius:7px}
+.ft-badge img{display:block;height:72px;width:auto;border-radius:7px;box-shadow:0 0 0 1px var(--border),0 0 0 transparent;transition:transform .5s var(--haptic),box-shadow .4s}
+@media (hover:hover){
+.ft-badge:hover img{transform:translateY(-4px) scale(1.04);box-shadow:0 0 0 1px var(--border),0 14px 28px color-mix(in srgb,var(--accent) 32%,transparent)}
+}
+.ft-badge:focus-visible img{transform:translateY(-4px) scale(1.04)}
+.ft-badge:active img{transform:scale(.98)}
+@media (prefers-reduced-motion:reduce){
+.ft-badge img,.ft-badge:hover img,.ft-badge:focus-visible img,.ft-badge:active img{transform:none;transition:none}
+}
 @media (max-width:480px){
 .ft-badge img{height:56px}
 }
