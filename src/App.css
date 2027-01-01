@@ -433,7 +433,12 @@ html{background:var(--bg)}
 /* Hero typewriter: hidden part keeps layout; no slide-in so lines never move */
 .hero-ghost{visibility:hidden}
 .hero-title>span{transform:none;transition:opacity .2s var(--ease)}
-.brands{padding-block:0}
+.brands{padding-block:48px 0}
+/* The strip is as tall as its tallest logo, so most logos already have air below them. */
+@media (prefers-reduced-motion:no-preference){
+.brands + .contact .wrap{padding-top:92px}
+@media (max-width:768px){.brands + .contact .wrap{padding-top:78px}}
+}
 .brands .eyebrow{display:flex;align-items:center;gap:10px;font-family:var(--font-sans);font-weight:400;margin-bottom:14px}
 .brands .eyebrow::before{content:"";width:28px;height:2px;border-radius:2px;background:var(--accent)}
 .bstrip{--bp:clamp(22px,3vw,44px);--fade:clamp(24px,8vw,120px);overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 var(--fade),#000 calc(100% - var(--fade)),transparent);mask-image:linear-gradient(90deg,transparent,#000 var(--fade),#000 calc(100% - var(--fade)),transparent)}
