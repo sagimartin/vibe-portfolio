@@ -6,7 +6,7 @@ export const COPY = {
       greeting: 'Hello.',
       beforeName: "I'm ",
       afterName: '',
-      roles: ['Shopify Select Partner', 'Frontend Developer'],
+      roles: ['Shopify Silver Partner', 'Frontend Developer'],
       scroll: 'Scroll'
     },
     work: {
@@ -20,7 +20,7 @@ export const COPY = {
       title: 'My projects\nin numbers.',
       ordersLabel: 'Orders',
       valueLabel: 'Estimated gross sales',
-      ratingLabel: 'Shopify Select Partner rating',
+      ratingLabel: 'Shopify Silver Partner rating',
       ratingValue: '5.0',
       ratingNote: '4 reviews on Shopify Partners',
       ratingUrl: 'https://www.shopify.com/partners/directory/partner/sagi-martin-e-v'
@@ -45,7 +45,7 @@ export const COPY = {
       greeting: 'Szia.',
       beforeName: '',
       afterName: ' vagyok',
-      roles: ['Shopify Select Partner', 'Frontend fejlesztő'],
+      roles: ['Shopify Silver Partner', 'Frontend fejlesztő'],
       scroll: 'Görgess'
     },
     work: {
@@ -59,7 +59,7 @@ export const COPY = {
       title: 'Projektjeim\nszámokban.',
       ordersLabel: 'Rendelések',
       valueLabel: 'Becsült bruttó értékesítés',
-      ratingLabel: 'Shopify Select Partner értékelés',
+      ratingLabel: 'Shopify Silver Partner értékelés',
       ratingValue: '5.0',
       ratingNote: '4 értékelés a Shopify Partners oldalon',
       ratingUrl: 'https://www.shopify.com/partners/directory/partner/sagi-martin-e-v'

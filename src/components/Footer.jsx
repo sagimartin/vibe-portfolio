@@ -2,11 +2,8 @@ import LanguageSwitch from './LanguageSwitch.jsx'
 import ThemeSwitch from './ThemeSwitch.jsx'
 import { ArrowNE, ArrowUp } from './icons.jsx'
 import { prefersReducedMotion } from '../lib/motion.js'
-import badgeBlack from '../assets/shopify_select_partner_black.svg'
-import badgeWhite from '../assets/shopify_select_partner_white.svg'
 
 const EMAIL = 'hello@sagimartin.com'
-const PARTNER_URL = 'https://www.shopify.com/partners/directory/partner/sagi-martin-e-v'
 
 function RollLink({ href, label, external }) {
   const extra = external ? { target: '_blank', rel: 'noopener noreferrer' } : {}
@@ -28,13 +25,6 @@ function RollLink({ href, label, external }) {
 function Footer({ strings, language, onLanguageChange, barStrings }) {
   const ringText = (strings.top.toUpperCase() + ' • ').repeat(2)
   const credits = strings.credits.replace('{year}', String(new Date().getFullYear()))
-
-  const badge = (className) => (
-    <a className={className} href={PARTNER_URL} target="_blank" rel="noopener noreferrer">
-      <img className="l" src={badgeBlack} alt="Shopify Select Partner" width="262" height="116" />
-      <img className="d" src={badgeWhite} alt="" aria-hidden="true" width="262" height="116" />
-    </a>
-  )
 
   function backToTop(event) {
     event.preventDefault()
@@ -65,7 +55,6 @@ function Footer({ strings, language, onLanguageChange, barStrings }) {
               <ArrowUp />
             </span>
           </button>
-          {badge('ft-badge')}
         </div>
         <nav>
           <RollLink href={'mailto:' + EMAIL} label="Mail" />
@@ -75,7 +64,6 @@ function Footer({ strings, language, onLanguageChange, barStrings }) {
         </nav>
       </div>
       <div className="ft-in ft-bar">
-        {badge('ft-badge ft-badge-bar')}
         <span className="ft-credits">{credits}</span>
         <div className="ft-prefs">
           <LanguageSwitch language={language} onChange={onLanguageChange} label={barStrings.language} />

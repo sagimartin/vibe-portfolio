@@ -243,15 +243,7 @@ html{scroll-behavior:auto}
 footer#foot{border-top:0;padding:0;color:var(--muted);font-size:14px;position:relative;background:var(--bg)}
 .ft-in{width:min(1200px,85vw);margin-inline:auto}
 .ft-bar{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;justify-content:space-between;padding-block:22px;border-top:1px solid var(--border)}
-.ft-badge{margin-top:18px}
-.ft-badge img{height:76px;width:auto}
-.ft-badge .l{display:var(--logo-l)}
-.ft-badge .d{display:var(--logo-d)}
-.ft-roll a.ft-badge{height:auto;overflow:visible}
-.ft-uphold .ft-badge{display:none}
-.ft-bar .ft-badge-bar{display:block;order:1;margin:0 0 0 -8.7px}
-.ft-bar .ft-badge-bar img{height:56px}
-.ft-bar .ft-prefs{order:2}
+.ft-bar .ft-prefs{order:2;margin-left:auto}
 .ft-bar .ft-credits{order:3;flex-basis:100%;text-align:center;margin-top:14px}
 .ft-prefs{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 .ft-roll{display:grid;grid-template-columns:1fr 1fr;gap:28px 48px;padding-block:56px 36px;align-items:center}
@@ -381,7 +373,6 @@ textarea,input:not([type=checkbox]):not([type=radio]){cursor:text}
 .ft-roll a{font-size:clamp(30px,4.6vw,64px)}
 .ft-roll{align-items:stretch}
 .ft-roll .ft-uphold{align-items:flex-end;justify-content:space-between;padding-top:0}
-.ft-badge{margin-top:0;margin-bottom:-12px}
 }
 .langpill button,.dbody .cta.fill{position:relative}
 .langpill button::after,.dbody .cta.fill::after{content:"";position:absolute;inset:-11px -8px}
