@@ -258,6 +258,12 @@ footer#foot{border-top:0;padding:0;color:var(--muted);font-size:14px;position:re
 }
 .ft-bar .ft-prefs{grid-area:1/2;justify-content:flex-end}
 .ft-bar .ft-credits{grid-area:2/2;text-align:right;line-height:20px}
+/* phones: switches + copyright add up to the badge height (36 + 4 + 16 = 56) */
+@media (max-width:480px){
+.ft-bar{row-gap:4px}
+.ft-bar .langpill,.ft-bar .theme-switch{height:36px}
+.ft-bar .ft-credits{font-size:13px;line-height:16px}
+}
 .ft-prefs{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 .ft-roll{display:grid;grid-template-columns:1fr 1fr;gap:28px 48px;padding-block:56px 36px;align-items:center}
 .ft-roll nav{display:flex;flex-direction:column;gap:4px}
