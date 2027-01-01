@@ -31,6 +31,9 @@ function Hero({ strings, scrollLabel, ariaLabel }) {
   const after = strings.afterName || ''
   const nameText = 'Martin'
   const line2Len = before.length + nameText.length + after.length
+  // Once the intro is over, always show the full lines: the other language's text can be longer.
+  const shown1 = rotOn ? strings.greeting.length : typed1
+  const shown2 = rotOn ? line2Len : typed2
 
   useEffect(() => {
     const timers = []
@@ -129,12 +132,12 @@ function Hero({ strings, scrollLabel, ariaLabel }) {
       <div className="wrap">
         <div className="hero-block">
           <h1 className="hero-title" aria-label={strings.greeting + ' ' + strings.beforeName + 'Martin' + strings.afterName}>
-            <span className={typed1 > 0 ? 'hero-out on' : 'hero-out'}>{typedText(strings.greeting, typed1)}</span>
-            <span className={typed2 > 0 ? 'on' : ''}>
-              {before && <span className="hero-out">{typedText(before, typed2)}</span>}
-              <span className="hero-name">{typedText(nameText, typed2 - before.length)}</span>
-              {after && <span className="hero-out">{typedText(after, typed2 - before.length - nameText.length)}</span>}
-              <span className={typed2 >= line2Len ? 'hero-ast' : 'hero-ast hero-ghost'} aria-hidden="true">
+            <span className={shown1 > 0 ? 'hero-out on' : 'hero-out'}>{typedText(strings.greeting, shown1)}</span>
+            <span className={shown2 > 0 ? 'on' : ''}>
+              {before && <span className="hero-out">{typedText(before, shown2)}</span>}
+              <span className="hero-name">{typedText(nameText, shown2 - before.length)}</span>
+              {after && <span className="hero-out">{typedText(after, shown2 - before.length - nameText.length)}</span>}
+              <span className={shown2 >= line2Len ? 'hero-ast' : 'hero-ast hero-ghost'} aria-hidden="true">
                 <svg viewBox="0 0 24 24">
                   <path d="M12 1.5v21M2.9 6.75l18.2 10.5M2.9 17.25l18.2-10.5" />
                 </svg>
