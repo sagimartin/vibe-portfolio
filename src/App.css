@@ -253,16 +253,16 @@ footer#foot{border-top:0;padding:0;color:var(--muted);font-size:14px;position:re
 @media (prefers-reduced-motion:reduce){
 .ft-badge img,.ft-badge:hover img,.ft-badge:focus-visible img,.ft-badge:active img{transform:none;transition:none}
 }
-@media (max-width:480px){
-.ft-badge img{height:56px}
-}
 .ft-bar .ft-prefs{grid-area:1/2;justify-content:flex-end}
 .ft-bar .ft-credits{grid-area:2/2;text-align:right;line-height:20px}
-/* phones: switches + copyright add up to the badge height (36 + 4 + 16 = 56) */
-@media (max-width:480px){
-.ft-bar{row-gap:4px}
-.ft-bar .langpill,.ft-bar .theme-switch{height:36px}
-.ft-bar .ft-credits{font-size:13px;line-height:16px}
+/* one centred column wherever the links and the round button are stacked too */
+@media (max-width:860px){
+.ft-bar{grid-template-columns:auto;justify-content:center;justify-items:center;row-gap:20px;padding-block:32px}
+.ft-badge,.ft-bar .ft-prefs,.ft-bar .ft-credits{grid-area:auto}
+.ft-badge{order:1}
+.ft-bar .ft-prefs{order:2}
+.ft-bar .ft-credits{order:3;text-align:center}
+.ft-roll nav{text-align:center}
 }
 .ft-prefs{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 .ft-roll{display:grid;grid-template-columns:1fr 1fr;gap:28px 48px;padding-block:56px 36px;align-items:center}
