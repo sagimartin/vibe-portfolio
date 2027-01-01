@@ -436,13 +436,13 @@ html{background:var(--bg)}
 .brands{padding-block:0}
 .brands .eyebrow{display:flex;align-items:center;gap:10px;font-family:var(--font-sans);font-weight:400;margin-bottom:14px}
 .brands .eyebrow::before{content:"";width:28px;height:2px;border-radius:2px;background:var(--accent)}
-.bstrip{--bp:clamp(20px,2.6vw,38px);--fade:clamp(24px,8vw,120px);overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 var(--fade),#000 calc(100% - var(--fade)),transparent);mask-image:linear-gradient(90deg,transparent,#000 var(--fade),#000 calc(100% - var(--fade)),transparent)}
+.bstrip{--bp:clamp(22px,3vw,44px);--fade:clamp(24px,8vw,120px);overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 var(--fade),#000 calc(100% - var(--fade)),transparent);mask-image:linear-gradient(90deg,transparent,#000 var(--fade),#000 calc(100% - var(--fade)),transparent)}
 .btrack{display:flex;width:max-content;animation:brandslide calc(var(--n)*5s) linear infinite}
 .btrack ul{display:flex;align-items:center;list-style:none}
-.btrack a,.btrack button,.bplain{display:flex;align-items:center;justify-content:center;height:104px;padding:0 var(--bp);border:0;background:none;color:var(--text);text-decoration:none;opacity:.55;transition:opacity .3s var(--ease)}
+.btrack a,.btrack button,.bplain{display:flex;align-items:center;justify-content:center;height:140px;padding:0 var(--bp);border:0;background:none;color:var(--text);text-decoration:none;opacity:.55;transition:opacity .3s var(--ease)}
 .btrack :focus-visible{outline-offset:-3px;opacity:1}
-.btrack img{display:block;width:calc(var(--w)*var(--bu,54px));height:auto;aspect-ratio:var(--ar);filter:brightness(0)}
-.bname{font:600 26px/1 var(--font-display);letter-spacing:-.03em;white-space:nowrap}
+.btrack img{display:block;width:calc(var(--w)*var(--bu,70px));height:auto;aspect-ratio:var(--ar);filter:brightness(0)}
+.bname{font:600 32px/1 var(--font-display);letter-spacing:-.03em;white-space:nowrap}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .btrack img{filter:brightness(0) invert(1)}}
 :root[data-theme="dark"] .btrack img{filter:brightness(0) invert(1)}
 .btrack:focus-within{animation-play-state:paused}
@@ -452,13 +452,14 @@ html{background:var(--bg)}
 }
 @keyframes brandslide{to{transform:translateX(-25%)}}
 @media (max-width:768px){
-.btrack{--bu:46px}
-.btrack a,.btrack button,.bplain{height:88px}
+.btrack{--bu:60px}
+.btrack a,.btrack button,.bplain{height:116px}
 }
 /* without motion the logos stand still, wrapped so all of them are visible */
 @media (prefers-reduced-motion:reduce){
 .bstrip{-webkit-mask-image:none;mask-image:none}
-.btrack{display:block;width:min(1200px,85vw);margin-inline:auto;animation:none}
+.btrack{--bu:46px;display:block;width:min(1200px,85vw);margin-inline:auto;animation:none}
+.btrack a,.btrack button,.bplain{height:88px}
 .btrack ul{flex-wrap:wrap}
 .btrack ul[aria-hidden]{display:none}
 .btrack ul{margin-inline:calc(var(--bp)*-1)}
