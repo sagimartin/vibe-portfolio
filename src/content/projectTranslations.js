@@ -26,14 +26,14 @@ export const PROJECT_TRANSLATIONS = {
         'A TAÁTI Pastry Studio egy budapesti boutique cukrász márka, ahol a desszertek közös rituáléként jelennek meg.\n\nA D2C felület mellett külön B2B oldal is készült, egyedi B2B rendelési logikával a nagyker és partner megrendelési folyamatokhoz.\n\nA vásárlók a kosárban előre választható dátum- és idősávfoglalással tudnak rendelni személyes átvételhez vagy kiszállításhoz.\n\nLátogass el a taatipastry.hu oldalra, és ismerd meg a TAÁTI élményt.'
     },
     'celeni-hu': {
-      summary: 'Divat, belsőépítészet & wellness',
+      summary: 'Divat & belsőépítészet',
       description:
-        "A Celeni egy budapesti divatmárka, amely a precíz szabászatra és az időtlen, könnyed eleganciájú sziluettekre épül.\n\nMára a ruházaton és kiegészítőkön túl teljes életmód-márkává nőtte ki magát: a Celeni Design belsőépítészeti stílustervezést, brand- és social media szolgáltatásokat kínál, a Camp Anima pedig egy szezonális wellness retreat — pilates, regeneráló jóga és közös étkezések a természetben."
+        "A Celeni egy budapesti divatmárka, amely a precíz szabászatra és az időtlen, könnyed eleganciájú sziluettekre épül.\n\nMára a ruházaton és kiegészítőkön túl teljes életmód-márkává nőtte ki magát: a Celeni Design belsőépítészeti stílustervezést, brand- és social media szolgáltatásokat kínál."
     },
     'campanima-com': {
       summary: 'Mozgás- és mindfulness-elvonulások',
       description:
-        'A Camp Anima kis létszámú mozgás- és mindfulness-elvonulásokat szervez a hétköznapoktól távol, egy olasz alpesi középkori kastélytól a zalai dombokig.\n\nA Celeni testvérmárkája. Az oldalnak saját domainje és megjelenése van, de a kettő egy közös Shopify adminból fut.\n\nAz angol és magyar oldal programmal és árakkal mutatja be az elvonulásokat. Online fizetés nincs rajta, a vendégek e-mailben foglalnak helyet.'
+        'A Camp Anima kis csoportokat visz ki a hétköznapokból, varázslatos helyekre, ahol a fáradt elme végre megpihen. Az előző elvonulás Toszkánában volt, 2027-ben a zalai dombok és egy Comói-tó feletti középkori kastély következik.\n\nA napok a természetben végzett mozgásra épülnek, a pilatestől a qi gongig. Az esték egyetlen hosszú, gyertyafényes asztalnál érnek véget.\n\nA weboldal teljes képernyős képekkel nyit, amelyek az első pillanatban megteremtik a hangulatot, majd történetként vezet végig a helyszíneken, magyarul és angolul.'
     },
     'vitezkurtos-hu': {
       summary: 'ERDÉLYI KÜRTŐSKALÁCS MANUFAKTÚRA',

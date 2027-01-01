@@ -111,8 +111,8 @@
     {
       "id": "celeni-hu",
       "title": "Celeni.hu",
-      "summary": "Fashion, interior design & wellness",
-      "description": "Celeni is a Budapest-born fashion line built around precise tailoring and timeless, effortlessly sophisticated silhouettes.\n\nToday, it spans far beyond clothing and accessories into a full lifestyle brand: Celeni Design offers interior styling, brand, and social content services, while Camp Anima is a seasonal wellness retreat — pilates, restorative yoga, and shared meals in nature.",
+      "summary": "Fashion & interior design",
+      "description": "Celeni is a Budapest-born fashion line built around precise tailoring and timeless, effortlessly sophisticated silhouettes.\n\nToday, it spans far beyond clothing and accessories into a full lifestyle brand: Celeni Design offers interior styling, brand, and social content services.",
       "tags": [
         "Shopify",
         "Atelier theme",
@@ -127,17 +127,13 @@
       ],
       "badge": "Shopify",
       "imageKey": "celeni",
-      "url": "https://celeni.hu",
-      "related": {
-        "label": "Camp Anima",
-        "id": "campanima-com"
-      }
+      "url": "https://celeni.hu"
     },
     {
       "id": "campanima-com",
       "title": "CampAnima.com",
       "summary": "Movement & mindfulness retreats",
-      "description": "Camp Anima organizes small movement and mindfulness retreats off the grid, from a medieval castle in the Italian Alps to the Zala Hills in Hungary.\n\nIt is a sister brand of Celeni. The site has its own domain and design, but both are run from one Shopify admin.\n\nThe English and Hungarian pages present each retreat with its program and prices. There is no online checkout, guests reserve their place by email.",
+      "description": "Camp Anima takes small groups off the grid, to magical places where a tired mind can finally rest. The last retreat was in Tuscany. In 2027 it heads to the Zala Hills in Hungary and a medieval castle above Lake Como.\n\nThe days are built around movement in nature, from Pilates to qi gong. The evenings end at one long, candlelit table.\n\nThe website opens with full-screen imagery that sets the mood from the first moment, then leads through each location like a story, in English and Hungarian.",
       "tags": [
         "Shopify",
         "Atelier theme",
@@ -145,11 +141,7 @@
       ],
       "badge": "Shopify",
       "imageKey": "campanima",
-      "url": "https://www.campanima.com/",
-      "related": {
-        "label": "Celeni",
-        "id": "celeni-hu"
-      }
+      "url": "https://www.campanima.com/"
     },
     {
       "id": "vitezkurtos-hu",
