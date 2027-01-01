@@ -16,7 +16,7 @@ export const COPY = {
     },
     work: {
       eyebrow: 'Selected work',
-      title: 'My\u00a0own projects',
+      title: 'Portfolio',
       hint: 'Select a project to open it',
       visit: 'Visit site'
     },
@@ -60,7 +60,7 @@ export const COPY = {
     },
     work: {
       eyebrow: 'Válogatott munkák',
-      title: 'Saját projektek',
+      title: 'Portfólió',
       hint: 'Válassz egy projektet a megnyitáshoz',
       visit: 'Weboldal megnyitása'
     },

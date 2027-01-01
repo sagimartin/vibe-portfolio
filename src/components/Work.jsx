@@ -1,4 +1,4 @@
-import { Fragment, useCallback, useEffect, useRef, useState } from 'react'
+import { Fragment, useCallback, useRef, useState } from 'react'
 import { ArrowNE } from './icons.jsx'
 import { prefersReducedMotion, slideToNode } from '../lib/motion.js'
 
@@ -20,20 +20,6 @@ function Work({ strings, projects, ariaLabel }) {
     },
     [openId]
   )
-
-  // the logo strip opens a project here
-  useEffect(() => {
-    function onOpen(event) {
-      const index = projects.findIndex((project) => project.id === event.detail)
-      if (index < 0) return
-      if (openId === event.detail) slideToNode(itemRefs.current[index])
-      else toggle(event.detail, index)
-      document.getElementById('row-' + event.detail)?.focus({ preventScroll: true })
-    }
-
-    window.addEventListener('project:open', onOpen)
-    return () => window.removeEventListener('project:open', onOpen)
-  }, [openId, projects, toggle])
 
   const reduce = prefersReducedMotion()
 

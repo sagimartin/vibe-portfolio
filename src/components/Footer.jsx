@@ -22,7 +22,7 @@ function RollLink({ href, label, external }) {
   )
 }
 
-function Footer({ strings, language, onLanguageChange, barStrings }) {
+function Footer({ strings, language, onLanguageChange, barStrings, brands }) {
   const ringText = (strings.top.toUpperCase() + ' • ').repeat(2)
   const credits = strings.credits.replace('{year}', String(new Date().getFullYear()))
 
@@ -63,6 +63,7 @@ function Footer({ strings, language, onLanguageChange, barStrings }) {
           ))}
         </nav>
       </div>
+      {brands}
       <div className="ft-in ft-bar">
         <span className="ft-credits">{credits}</span>
         <div className="ft-prefs">

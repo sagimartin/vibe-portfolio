@@ -1,8 +1,18 @@
 import { useMemo, useRef } from 'react'
 import { PARTNERS } from '../content/index.js'
+import { slideToNode } from '../lib/motion.js'
 
 // enough copies that the strip stays full on very wide screens; the animation moves by exactly one
 const COPIES = [0, 1, 2, 3]
+
+// opens the project in the projects list, the same way as clicking its row
+function openProject(id) {
+  const row = document.getElementById('row-' + id)
+  if (!row) return
+  if (row.getAttribute('aria-expanded') === 'true') slideToNode(row.closest('.item'))
+  else row.click()
+  row.focus({ preventScroll: true })
+}
 
 function Mark({ brand }) {
   if (!brand.logo) return <span className="bname">{brand.name}</span>
@@ -56,9 +66,7 @@ function Brands({ strings, projects, language }) {
                         type="button"
                         tabIndex={tabIndex}
                         aria-label={`${brand.name}: ${strings.open}`}
-                        onClick={() =>
-                          window.dispatchEvent(new CustomEvent('project:open', { detail: brand.id }))
-                        }
+                        onClick={() => openProject(brand.id)}
                       >
                         <Mark brand={brand} />
                       </button>
