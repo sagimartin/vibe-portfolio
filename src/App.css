@@ -433,7 +433,9 @@ html{background:var(--bg)}
 /* Hero typewriter: hidden part keeps layout; no slide-in so lines never move */
 .hero-ghost{visibility:hidden}
 .hero-title>span{transform:none;transition:opacity .2s var(--ease)}
-.brands{padding-block:48px 0}
+/* The last number row above has its own bottom padding, larger on desktop. */
+.brands{padding-block:0}
+@media (max-width:768px){.brands{padding-top:24px}}
 /* The strip is as tall as its tallest logo, so most logos already have air below them. */
 @media (prefers-reduced-motion:no-preference){
 .brands + .contact .wrap{padding-top:92px}
