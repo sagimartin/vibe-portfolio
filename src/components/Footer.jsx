@@ -2,8 +2,10 @@ import LanguageSwitch from './LanguageSwitch.jsx'
 import ThemeSwitch from './ThemeSwitch.jsx'
 import { ArrowNE, ArrowUp } from './icons.jsx'
 import { prefersReducedMotion } from '../lib/motion.js'
+import partnerBadge from '../assets/shopify_silver_partner.png'
 
 const EMAIL = 'hello@sagimartin.com'
+const PARTNER_URL = 'https://www.shopify.com/partners/directory/partner/sagi-martin-e-v'
 
 function RollLink({ href, label, external }) {
   const extra = external ? { target: '_blank', rel: 'noopener noreferrer' } : {}
@@ -64,6 +66,9 @@ function Footer({ strings, language, onLanguageChange, barStrings }) {
         </nav>
       </div>
       <div className="ft-in ft-bar">
+        <a className="ft-badge" href={PARTNER_URL} target="_blank" rel="noopener noreferrer">
+          <img src={partnerBadge} alt="Shopify Silver Partner" width="808" height="396" loading="lazy" />
+        </a>
         <span className="ft-credits">{credits}</span>
         <div className="ft-prefs">
           <LanguageSwitch language={language} onChange={onLanguageChange} label={barStrings.language} />

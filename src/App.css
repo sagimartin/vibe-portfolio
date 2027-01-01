@@ -243,7 +243,12 @@ html{scroll-behavior:auto}
 footer#foot{border-top:0;padding:0;color:var(--muted);font-size:14px;position:relative;background:var(--bg)}
 .ft-in{width:min(1200px,85vw);margin-inline:auto}
 .ft-bar{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;justify-content:space-between;padding-block:22px;border-top:1px solid var(--border)}
-.ft-bar .ft-prefs{order:2;margin-left:auto}
+.ft-badge{display:block;order:1}
+.ft-badge img{display:block;height:72px;width:auto}
+@media (max-width:480px){
+.ft-badge img{height:56px}
+}
+.ft-bar .ft-prefs{order:2}
 .ft-bar .ft-credits{order:3;flex-basis:100%;text-align:center;margin-top:14px}
 .ft-prefs{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 .ft-roll{display:grid;grid-template-columns:1fr 1fr;gap:28px 48px;padding-block:56px 36px;align-items:center}
