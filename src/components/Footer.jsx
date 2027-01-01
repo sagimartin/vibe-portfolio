@@ -1,13 +1,9 @@
-import { useEffect, useRef, useState } from 'react'
 import LanguageSwitch from './LanguageSwitch.jsx'
 import ThemeSwitch from './ThemeSwitch.jsx'
 import { ArrowNE, ArrowUp } from './icons.jsx'
 import { prefersReducedMotion } from '../lib/motion.js'
-import partnerBadgeShimmer from '../assets/shopify_silver_partner_shimmer.gif'
-import partnerBadge from '../assets/shopify_silver_partner.png'
 
 const EMAIL = 'hello@sagimartin.com'
-const PARTNER_URL = 'https://www.shopify.com/partners/directory/partner/sagi-martin-e-v'
 
 function RollLink({ href, label, external }) {
   const extra = external ? { target: '_blank', rel: 'noopener noreferrer' } : {}
@@ -30,30 +26,13 @@ function Footer({ strings, language, onLanguageChange, barStrings }) {
   const ringText = (strings.top.toUpperCase() + ' • ').repeat(2)
   const credits = strings.credits.replace('{year}', String(new Date().getFullYear()))
 
-  // The mobile badge is a 2 MB GIF and native lazy loading fetches it far too early on a page this short,
-  // so the image is only added once the footer is less than a screen away.
-  const footerRef = useRef(null)
-  const [near, setNear] = useState(() => typeof IntersectionObserver === 'undefined')
-
-  useEffect(() => {
-    if (near) return undefined
-    const observer = new IntersectionObserver(
-      (entries) => {
-        if (entries.some((entry) => entry.isIntersecting)) setNear(true)
-      },
-      { rootMargin: '600px 0px' }
-    )
-    observer.observe(footerRef.current)
-    return () => observer.disconnect()
-  }, [near])
-
   function backToTop(event) {
     event.preventDefault()
     window.scrollTo({ top: 0, behavior: prefersReducedMotion() ? 'auto' : 'smooth' })
   }
 
   return (
-    <footer id="foot" ref={footerRef}>
+    <footer id="foot">
       <div className="ft-in ft-roll">
         <div className="ft-uphold">
           <button
@@ -84,21 +63,7 @@ function Footer({ strings, language, onLanguageChange, barStrings }) {
           ))}
         </nav>
       </div>
-      <div className="ft-bar">
-        <a
-          className="ft-badge"
-          href={PARTNER_URL}
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label="Shopify Silver Partner"
-        >
-          {near && (
-            <picture>
-              <source media="(max-width: 860px) and (prefers-reduced-motion: no-preference)" srcSet={partnerBadgeShimmer} />
-              <img src={partnerBadge} alt="Shopify Silver Partner" width="808" height="396" />
-            </picture>
-          )}
-        </a>
+      <div className="ft-in ft-bar">
         <span className="ft-credits">{credits}</span>
         <div className="ft-prefs">
           <LanguageSwitch language={language} onChange={onLanguageChange} label={barStrings.language} />
