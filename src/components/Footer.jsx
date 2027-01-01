@@ -2,6 +2,7 @@ import LanguageSwitch from './LanguageSwitch.jsx'
 import ThemeSwitch from './ThemeSwitch.jsx'
 import { ArrowNE, ArrowUp } from './icons.jsx'
 import { prefersReducedMotion } from '../lib/motion.js'
+import partnerBadgeShimmer from '../assets/shopify_silver_partner_shimmer.gif'
 import partnerBadge from '../assets/shopify_silver_partner.png'
 
 const EMAIL = 'hello@sagimartin.com'
@@ -67,7 +68,10 @@ function Footer({ strings, language, onLanguageChange, barStrings }) {
       </div>
       <div className="ft-in ft-bar">
         <a className="ft-badge" href={PARTNER_URL} target="_blank" rel="noopener noreferrer">
-          <img src={partnerBadge} alt="Shopify Silver Partner" width="808" height="396" loading="lazy" />
+          <picture>
+            <source media="(prefers-reduced-motion: reduce)" srcSet={partnerBadge} />
+            <img src={partnerBadgeShimmer} alt="Shopify Silver Partner" width="600" height="294" loading="lazy" />
+          </picture>
         </a>
         <span className="ft-credits">{credits}</span>
         <div className="ft-prefs">
