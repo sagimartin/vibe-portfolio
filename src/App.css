@@ -255,11 +255,11 @@ footer#foot{border-top:0;padding:0;color:var(--muted);font-size:14px;position:re
 }
 .ft-bar .ft-prefs{grid-area:1/2;justify-content:flex-end}
 .ft-bar .ft-credits{grid-area:2/2;text-align:right;line-height:20px}
-/* phones and tablets: one centred column, with the badge nearly as wide as the column */
+/* phones and tablets: one centred column, with the badge slightly wider than the switches (174px) below it */
 @media (max-width:860px){
 .ft-bar{grid-template-columns:auto;justify-content:center;justify-items:center;row-gap:20px;padding-block:32px}
-.ft-badge,.ft-badge img{border-radius:clamp(14px,3.8vw,21px)}
-.ft-badge img{width:min(85vw,480px);height:auto}
+.ft-badge,.ft-badge img{border-radius:9px}
+.ft-badge img{width:196px;height:auto}
 .ft-badge,.ft-bar .ft-prefs,.ft-bar .ft-credits{grid-area:auto}
 .ft-badge{order:1}
 .ft-bar .ft-prefs{order:2}
