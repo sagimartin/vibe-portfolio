@@ -9,9 +9,14 @@ export const COPY = {
       roles: ['Shopify Partner', 'Frontend Developer'],
       scroll: 'Scroll'
     },
+    brands: {
+      title: "Brands I've worked with",
+      open: 'open project',
+      visit: 'visit site'
+    },
     work: {
       eyebrow: 'Selected work',
-      title: 'Portfolio',
+      title: 'My\u00a0own projects',
       hint: 'Select a project to open it',
       visit: 'Visit site'
     },
@@ -48,9 +53,14 @@ export const COPY = {
       roles: ['Shopify Partner', 'Frontend fejlesztő'],
       scroll: 'Görgess'
     },
+    brands: {
+      title: 'Márkák, akikkel dolgoztam',
+      open: 'projekt megnyitása',
+      visit: 'weboldal megnyitása'
+    },
     work: {
       eyebrow: 'Válogatott munkák',
-      title: 'Portfólió',
+      title: 'Saját projektek',
       hint: 'Válassz egy projektet a megnyitáshoz',
       visit: 'Weboldal megnyitása'
     },

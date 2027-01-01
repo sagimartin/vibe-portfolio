@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from 'react'
 import './App.css'
 import SiteBar from './components/SiteBar.jsx'
 import Hero from './components/Hero.jsx'
+import Brands from './components/Brands.jsx'
 import Work from './components/Work.jsx'
 import Snapshot from './components/Snapshot.jsx'
 import Contact from './components/Contact.jsx'
@@ -40,6 +41,7 @@ function App() {
       <SiteBar language={language} onLanguageChange={setLanguage} strings={strings.bar} />
       <main>
         <Hero strings={strings.hero} scrollLabel={strings.hero.scroll} ariaLabel={strings.nav.home} />
+        <Brands strings={strings.brands} projects={projects} language={language} />
         <Work strings={strings.work} projects={projects} ariaLabel={strings.nav.work} />
         <Snapshot strings={strings.snapshot} language={language} ariaLabel={strings.snapshot.eyebrow} />
         <Contact strings={strings.contact} language={language} ariaLabel={strings.nav.contact} />
