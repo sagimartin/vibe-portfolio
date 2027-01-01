@@ -28,7 +28,7 @@ export const PROJECT_TRANSLATIONS = {
     'celeni-hu': {
       summary: 'Divat & belsőépítészet',
       description:
-        "A Celeni egy budapesti divatmárka, amely a precíz szabászatra és az időtlen, könnyed eleganciájú sziluettekre épül.\n\nMára a ruházaton és kiegészítőkön túl teljes életmód-márkává nőtte ki magát: a Celeni Design belsőépítészeti stílustervezést, brand- és social media szolgáltatásokat kínál."
+        "A Celeni egy budapesti divatmárka, amely a precíz szabászatra és az időtlen, könnyed eleganciájú sziluettekre épül.\n\nMára a ruházaton és kiegészítőkön túl teljes életmód-márkává nőtte ki magát: a Celeni Design belsőépítészeti stílustervezést, brand- és social media szolgáltatásokat is kínál."
     },
     'campanima-com': {
       summary: 'Mozgás- és mindfulness-elvonulások',
