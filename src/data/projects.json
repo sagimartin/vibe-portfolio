@@ -111,8 +111,8 @@
     {
       "id": "celeni-hu",
       "title": "Celeni.hu",
-      "summary": "Fashion, interior design & wellness",
-      "description": "Celeni is a Budapest-born fashion line built around precise tailoring and timeless, effortlessly sophisticated silhouettes.\n\nToday, it spans far beyond clothing and accessories into a full lifestyle brand: Celeni Design offers interior styling, brand, and social content services, while Camp Anima is a seasonal wellness retreat — pilates, restorative yoga, and shared meals in nature.",
+      "summary": "Fashion & interior design",
+      "description": "Celeni is a Budapest-born fashion line built around precise tailoring and timeless, effortlessly sophisticated silhouettes.\n\nToday, it spans far beyond clothing and accessories into a full lifestyle brand: Celeni Design offers interior styling, brand, and social content services.",
       "tags": [
         "Shopify",
         "Atelier theme",
@@ -127,11 +127,21 @@
       ],
       "badge": "Shopify",
       "imageKey": "celeni",
-      "url": "https://celeni.hu",
-      "relatedLink": {
-        "label": "Camp Anima",
-        "url": "https://celeni.hu/pages/campanima"
-      }
+      "url": "https://celeni.hu"
+    },
+    {
+      "id": "campanima-com",
+      "title": "CampAnima.com",
+      "summary": "Movement & mindfulness retreats",
+      "description": "Camp Anima organizes small-group movement and mindfulness retreats in wonderful places such as Tuscany, the Zala Hills in Hungary and a medieval castle above Lake Como.\n\nBuilt on Shopify, not as a classic online store but as a lifestyle site with booking.\n\nTake a look at the latest programs.",
+      "tags": [
+        "Shopify",
+        "Atelier theme",
+        "Multi-language"
+      ],
+      "badge": "Shopify",
+      "imageKey": "campanima",
+      "url": "https://www.campanima.com/"
     },
     {
       "id": "vitezkurtos-hu",

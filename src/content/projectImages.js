@@ -8,6 +8,8 @@ import taatiBlack from '../assets/taati_black.svg'
 import taatiWhite from '../assets/taati_white.svg'
 import mistyMondayBlack from '../assets/mistymonday_black.svg'
 import mistyMondayWhite from '../assets/mistymonday_white.svg'
+import campanimaBlack from '../assets/campanima_black.svg'
+import campanimaWhite from '../assets/campanima_white.svg'
 import celeniBlack from '../assets/celeni_black.png'
 import celeniWhite from '../assets/celeni_white.png'
 import vitezkurtosBlack from '../assets/vitezkurtos_black.svg'
@@ -21,6 +23,7 @@ export const PROJECT_IMAGES = {
   pemdelian: { light: pemdelianBlack, dark: pemdelianWhite },
   taati: { light: taatiBlack, dark: taatiWhite },
   mistyMonday: { light: mistyMondayBlack, dark: mistyMondayWhite },
+  campanima: { light: campanimaBlack, dark: campanimaWhite },
   celeni: { light: celeniBlack, dark: celeniWhite },
   vitezkurtos: { light: vitezkurtosBlack, dark: vitezkurtosWhite },
   anibox: { light: aniboxBlack, dark: aniboxWhite }
@@ -34,6 +37,8 @@ export const PROJECT_LOGO_FIT = {
   pemdelian: { ratio: 7.01 },
   taati: { ratio: 0.75, scale: 1.6 },
   mistyMonday: { ratio: 11.1 },
+  // hairline script, so it runs larger in the logo strip
+  campanima: { ratio: 3.32, strip: 1.45 },
   celeni: { ratio: 3.67 },
   vitezkurtos: { ratio: 5.05 },
   anibox: { ratio: 4.07 }

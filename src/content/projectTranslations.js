@@ -26,9 +26,14 @@ export const PROJECT_TRANSLATIONS = {
         'A TAÁTI Pastry Studio egy budapesti boutique cukrász márka, ahol a desszertek közös rituáléként jelennek meg.\n\nA D2C felület mellett külön B2B oldal is készült, egyedi B2B rendelési logikával a nagyker és partner megrendelési folyamatokhoz.\n\nA vásárlók a kosárban előre választható dátum- és idősávfoglalással tudnak rendelni személyes átvételhez vagy kiszállításhoz.\n\nLátogass el a taatipastry.hu oldalra, és ismerd meg a TAÁTI élményt.'
     },
     'celeni-hu': {
-      summary: 'Divat, belsőépítészet & wellness',
+      summary: 'Divat & belsőépítészet',
       description:
-        "A Celeni egy budapesti divatmárka, amely a precíz szabászatra és az időtlen, könnyed eleganciájú sziluettekre épül.\n\nMára a ruházaton és kiegészítőkön túl teljes életmód-márkává nőtte ki magát: a Celeni Design belsőépítészeti stílustervezést, brand- és social media szolgáltatásokat kínál, a Camp Anima pedig egy szezonális wellness retreat — pilates, regeneráló jóga és közös étkezések a természetben."
+        "A Celeni egy budapesti divatmárka, amely a precíz szabászatra és az időtlen, könnyed eleganciájú sziluettekre épül.\n\nMára a ruházaton és kiegészítőkön túl teljes életmód-márkává nőtte ki magát: a Celeni Design belsőépítészeti stílustervezést, brand- és social media szolgáltatásokat is kínál."
+    },
+    'campanima-com': {
+      summary: 'Mozgás- és mindfulness-elvonulások',
+      description:
+        'A Camp Anima kiscsoportos mozgás- és mindfulness-elvonulásokat szervez olyan csodálatos helyeken, mint Toszkána, a zalai dombság vagy egy középkori kastély a Comói-tó felett.\n\nShopifyra épült, de nem klasszikus webshop, hanem lifestyle oldal foglalással.\n\nNézd meg a legfrissebb programokat.'
     },
     'vitezkurtos-hu': {
       summary: 'ERDÉLYI KÜRTŐSKALÁCS MANUFAKTÚRA',
