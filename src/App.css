@@ -433,7 +433,7 @@ html{background:var(--bg)}
 /* Hero typewriter: hidden part keeps layout; no slide-in so lines never move */
 .hero-ghost{visibility:hidden}
 .hero-title>span{transform:none;transition:opacity .2s var(--ease)}
-.brands{padding-block:44px 16px}
+.brands{padding-block:0}
 .brands .eyebrow{display:flex;align-items:center;gap:10px;font-family:var(--font-sans);font-weight:400;margin-bottom:14px}
 .brands .eyebrow::before{content:"";width:28px;height:2px;border-radius:2px;background:var(--accent)}
 .bstrip{--bp:clamp(20px,2.6vw,38px);--fade:clamp(24px,8vw,120px);overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 var(--fade),#000 calc(100% - var(--fade)),transparent);mask-image:linear-gradient(90deg,transparent,#000 var(--fade),#000 calc(100% - var(--fade)),transparent)}
@@ -452,7 +452,6 @@ html{background:var(--bg)}
 }
 @keyframes brandslide{to{transform:translateX(-25%)}}
 @media (max-width:768px){
-.brands{padding-block:36px 12px}
 .btrack{--bu:46px}
 .btrack a,.btrack button,.bplain{height:88px}
 }

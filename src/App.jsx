@@ -4,8 +4,8 @@ import SiteBar from './components/SiteBar.jsx'
 import Hero from './components/Hero.jsx'
 import Work from './components/Work.jsx'
 import Snapshot from './components/Snapshot.jsx'
-import Contact from './components/Contact.jsx'
 import Brands from './components/Brands.jsx'
+import Contact from './components/Contact.jsx'
 import Footer from './components/Footer.jsx'
 import { COPY } from './content/index.js'
 import { getLocalizedProjects } from './lib/projects.js'
@@ -43,10 +43,10 @@ function App() {
         <Hero strings={strings.hero} scrollLabel={strings.hero.scroll} ariaLabel={strings.nav.home} />
         <Work strings={strings.work} projects={projects} ariaLabel={strings.nav.work} />
         <Snapshot strings={strings.snapshot} language={language} ariaLabel={strings.snapshot.eyebrow} />
+        <Brands strings={strings.brands} projects={projects} language={language} />
         <Contact strings={strings.contact} language={language} ariaLabel={strings.nav.contact} />
       </main>
       <Footer
-        brands={<Brands strings={strings.brands} projects={projects} language={language} />}
         strings={strings.footer}
         barStrings={strings.bar}
         language={language}
